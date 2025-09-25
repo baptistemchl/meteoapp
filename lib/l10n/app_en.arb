@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "appTitle": "Weather",
+  "now": "Now",
+  "humidity": "Humidity",
+  "uvIndex": "UV Index",
+  "airQuality": "Air Quality",
+  "wind": "Wind",
+  "hourlyForecast": "Hourly forecast",
+  "feelsLike": "Feels like",
+  "cond_cloudy": "Cloudy",
+  "cond_rain": "Rain",
+  "cond_thunder": "Thunderstorm",
+  "today": "Today"
+}

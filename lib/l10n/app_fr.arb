@@ -1,0 +1,15 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Météo",
+  "now": "Actuellement",
+  "humidity": "Humidité",
+  "uvIndex": "Indice UV",
+  "airQuality": "Qualité de l'air",
+  "wind": "Vent",
+  "hourlyForecast": "Prévisions horaires",
+  "feelsLike": "Ressenti",
+  "cond_cloudy": "Nuageux",
+  "cond_rain": "Averses",
+  "cond_thunder": "Orageux",
+  "today": "Aujourd'hui"
+}

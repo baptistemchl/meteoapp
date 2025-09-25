@@ -1,0 +1,5 @@
+timestamp,temp_c,condition
+2025-09-25T10:00:00Z,18.0,cloudy
+2025-09-25T11:00:00Z,18.5,rain
+2025-09-25T12:00:00Z,19.2,cloudy
+2025-09-25T13:00:00Z,20.1,thunder

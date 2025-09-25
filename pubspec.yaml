@@ -1,0 +1,40 @@
+name: meteo_mc2
+description: "Meteo's project for Arch MC2"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.0.0
+  dio: ^5.9.0
+  csv: ^6.0.0
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/data/current.csv
+    - assets/data/forecast.csv
+    - assets/images/sunny.png
+    - assets/images/cloudy.png
+    - assets/images/rainy.png
+    - assets/images/windy.png
+    - assets/images/default.png
